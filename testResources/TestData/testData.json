@@ -1,0 +1,16 @@
+{
+  "tests":
+  [
+    {
+      "userType" : "physio",
+      "action" : "login",
+      "phone" : "7897897815",
+      "otp" : "123456",
+      "dashboardAction" : "Routine",
+      "AddButton" : "Add"
+    }
+  ]
+}
+
+
+
